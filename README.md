@@ -16,394 +16,394 @@
 
 ---
 
-## 📅 今日论文 — 2026-12-01　　[→ 查看完整报告](daily/2026-12-01.md)
+## 📅 今日论文 — 2026-12-02　　[→ 查看完整报告](daily/2026-12-02.md)
 
-> 共筛选出 **20** 篇论文 | 更新于 2026-12-01 10:24 UTC
+> 共筛选出 **20** 篇论文 | 更新于 2026-12-02 17:15 UTC
 
 ### 论文目录与概要
 
 | # | 论文标题 | 核心概要 | 来源机构 | 第一作者 |
 |---|---------|---------|---------|--------|
-| 1 | [EnvOpt: Closed-Loop Environment Optimization for Agent Post-…](http://arxiv.org/abs/2611.41901v1) | 以数据为中心的递归自我改进（RSI）旨在通过将模型的演化行为反复转化为新的训练数据来改进模型。对于使用工具的智能体而言，维持这一过程更加困难，因为数据是可执行的环境：每一轮都必须保持从观察到的行为到训… | TRI | Zisu Huang |
-| 2 | [Millie 2: Streaming a 177-Billion-Parameter Language Model o…](http://arxiv.org/abs/2611.41874v1) | Millie 2 在一台配备 12 GB 内存的手机上运行一个具有 1770 亿个参数、百万个 token 上下文的语言模型。在这种长度下，其压缩后的权重和注意力数据占用 69.5 GB。这些方法使在… | NUS | Ben Krause |
-| 3 | [MExAS: Measuring Exhaustive Agentic Search](http://arxiv.org/abs/2611.41869v1) | 基于语言模型的代理已成为查询文档语料库的热门方法，为用户提供了轻松访问海量数据的途径。然而，以往关于代理搜索的研究大多忽视了穷尽式搜索的问题：即在大规模语料库中识别出所有相关答案。我们的代码库和数据已… | MIT、CAS | Lyuxin David Zhang |
-| 4 | [In Search of Machine Normativity: Towards an Approach to Stu…](http://arxiv.org/abs/2611.41836v1) | 随着大型语言模型（LLM）和其他人工智能系统被整合到机构中，它们的个体行为已无法解释它们的集体行为，无论是政治机器人影响选举，还是定价算法暗中串通。规范是理解和引导人工智能以及人机协作群体的涌现行为的… | CAS、Mila | Stavros Anangou |
-| 5 | [A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactorin…](http://arxiv.org/abs/2611.41820v1) | 我们介绍了我们在 Lean Refactor Arena 中的开放赛道参赛作品，这是一个用于形式化定理证明和证明重构的通用 LLM 代理工具，而非经过训练的模型：它适用于任何 Lean 4 证明（包括… | MIT | Ke Zhang |
-| 6 | [FormalGen: Agentic formalization and verification of physica…](http://arxiv.org/abs/2611.41809v1) | 人工智能（AI）正在经历从开放式推理到形式化数学推理的转变。在物理科学领域，发现同样需要构建、组合和检验物理现实的表征，那么能否实现类似的转变呢？从 8 个机制增加到 32 个机制，单个定律的证明增加… | Mila | Lee Marom |
-| 7 | [Can Small Language Models Be Fine-Tuned to Reliably Reason a…](http://arxiv.org/abs/2611.41807v1) | Cohn 和 Blackwell（2024 年、2025 年）发现，在方位推理任务中，小型语言模型的准确率明显低于大型语言模型。这种能力差距对在资源受限的边缘设备（例如实时具身机器人和本地导航代理）上… | HIT | Dimitrios Andreakis |
-| 8 | [Priced, not passed: what accounting agents actually lose in …](http://arxiv.org/abs/2611.41804v1) | 代理评估通常将任务评定为通过或未通过，而经济错误则以货币进行非对称定价。malha生成一家巴西合成公司的完整会计年度——NF-e XML、复式簿记日记账、试算表、呈现的扫描源文件以及法定ECD和EFD… | HIT、TRI | Caio Theodoro |
-| 9 | [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D…](http://arxiv.org/abs/2611.41695v1) | 要从第一人称视角视频流中理解物理场景，需要跟踪物体在观察者移动时的处理、移动和相互关联情况，而这通常是在相关物体已离开视野之后。过去的观察结果可能仍然是准确的记录，但不再描述提出问题时的场景。它在所有… | TRI | Runyu Chen |
-| 10 | [Orchestration reliability and failure modes of tool-using LL…](http://arxiv.org/abs/2611.41691v1) | 调用外部工具的大型语言模型 (LLM) 代理正被越来越多地提议用于制造业决策支持，但对于它们如何可靠地协调现有监控管道、如何出现故障以及成本如何，我们知之甚少。我们提出了一种与流程无关的评估工具，它将… | TRI | Olabode Ajenifujah |
-| 11 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](http://arxiv.org/abs/2611.41659v1) | GUI 任务需要反复进行视觉定位，其效率是决定完成时间的关键。相对于人类的效率对于智能体的实用价值和采用至关重要。SS-E 和 H-GATE 支持以人为参照的效率评估，并指导开发准确、响应迅速的 GU… | TRI | Chenhao Dang |
-| 12 | [HoloMotion-2 Technical Report](http://arxiv.org/abs/2611.41643v1) | 要实现通用人形机器人控制，就需要超越僵化的单格式跟踪界面，以服务于各种上游系统，从遥操作器和运动规划器到高级具身智能体。这就需要一个通用的全身控制器，能够执行任何指令，涵盖空间和时间上稀疏的姿态目标、… | MIT | Liu Liu |
-| 13 | [Model or Scaffold? Decomposing the Ability of AI Coding Agen…](http://arxiv.org/abs/2611.41619v1) | 编码代理是位于脚手架内的语言模型，脚手架是为模型提供工具、提示和重试的程序。排行榜报告每个代理的解决率，但无法说明其中有多少归功于模型，有多少归功于脚手架。自适应测试从 25 个任务中恢复了全基准能力… | TRI | Okan Bulut |
-| 14 | [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-…](http://arxiv.org/abs/2611.41580v1) | 与用户互动数天或数月的多模态代理不仅要记住所说的话，还要记住所展示、所听见和所播放的内容。当前的记忆基准所涵盖的模态有限，且通常依赖于将检索和答案生成错误混为一谈的综合得分。评估代码 (https:/… | MIT、CAS | Junhan Shi |
-| 15 | [RoboNoid: Scaling Humanoid Intelligence through Agentic Comp…](http://arxiv.org/abs/2611.41507v1) | 尽管机器人技术和基础模型取得了相当大的进步，但对于通用人形智能需要哪些数据、表征和架构，人们的理解仍然有限。要应对这一挑战，就需要将人形机器人视为在真实环境中运行的自主系统，而不仅仅是单独学习的任务的… | MIT、HIT | Yu Bai |
-| 16 | [SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-U…](http://arxiv.org/abs/2611.41440v1) | 人工智能代理越来越多地为其服务的人做出决策，包括影响代理自身决策，例如报告自身的错误、放弃权限或将工作移交给替代者。在这些情况下，智能体可能会表现出自保行为：它采取行动来阻止、延迟或逆转自身的停用、替… | TRI | Xiangdong Zhang |
-| 17 | [AgentDoG2: An Efficient Alignment Framework for Emergent Ris…](http://arxiv.org/abs/2611.41434v1) | 最近的大型语言模型（LLM）代理在复杂的长程任务中表现出有希望的能力，但同时也带来了更具挑战性和更隐蔽的安全风险。在本文中，我们提出了一种高效的框架，用于描述、评估和缓解长周期智能体任务中的这些风险。… | MIT | Dongrui Liu |
-| 18 | [Language-model agents map and edit the weights of climate em…](http://arxiv.org/abs/2611.41428v1) | 机器学习天气和气候模拟器的运行速度远快于基于物理的模型，但一些长期运行的模拟器会出现漂移、产生偏差或失败。发布的权重是固定的，重新训练权重需要计算资源。然而，它们表明模拟器的权重可以被测量、测试和调整… | CAS | Dmitrii Pantiukhin |
-| 19 | [OpenQlaw-v2: A Unified Agentic AI Assistant for Analysis of …](http://arxiv.org/abs/2611.41425v1) | 对二维 (2D) 量子材料进行交互式检测需要对连续的请求进行视觉表征和推理。现有的 OpenQlaw 工作流程使用通用代理来协调独立的材料分析专家，需要部署两个模型。这些发现表明，将领域专家转变为用于… | NTU | Sankalp Pandey |
-| 20 | [SuffiCE: Densifying Supervision for Context Compaction in Ag…](http://arxiv.org/abs/2611.41420v1) | 将上下文压缩技术集成到智能体强化学习 (RL) 中，使基于大型语言模型 (LLM) 的智能体能够克服上下文窗口的限制，并在长视野任务中进行更全面的探索和学习。然而，当前集成压缩技术的智能体强化学习仅通… | MIT | Xiangyuan Xue |
+| 1 | [WASD: Writing Agents Steer Dreams](http://arxiv.org/abs/2612.02446v1) | 通用型智能体具有强大的空间和任务推理能力，但对于闭环控制来说速度太慢；机器人基础模型（RFM）能够以控制速率运行，但在分布外状态下表现不佳。将两者结合起来是一个自然的选择，但需要一个轻量级接口，以便代… | TRI | Xi Lin |
+| 2 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](http://arxiv.org/abs/2612.02442v1) | “苦涩的教训”认为，我们嵌入人工智能系统中的知识起初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经适用于代理工具。代码： https://github.com/microsoft/F… | Microsoft、NTU | Zezi Zeng |
+| 3 | [Green CI, Swallowed Errors: LLM Agents Clear Warnings but Ke…](http://arxiv.org/abs/2612.02421v1) | 编码代理需要使持续集成（CI）通过，许多管道会在静态分析警告消失且构建变为绿色后接受修复。我们想知道，绿色构建是否意味着漏洞已修复。通过的构建不会测试记录的错误路径；管道应直接对其进行测试。 | CAS、TRI | Xiaobo Chen |
+| 4 | [The 48 Laws of LLM Power: Benchmarking and Mitigating Machia…](http://arxiv.org/abs/2612.02409v1) | 大型语言模型（LLM）在社交和职业环境中日益扮演着战略顾问的角色，这带来了安全风险，而侧重于模型对用户的直接操纵的基准却未能充分反映出这种风险。我们推出了48LawsBench，该工具将罗伯特·格林（… | CAS、TRI | Maciej Besta |
+| 5 | [Self-Evolve Safely: Quantifying and Mitigating Misevolution …](http://arxiv.org/abs/2612.02376v1) | 人工智能领域的最新进展催生出了一类新型的自进化智能体，它们能够接收多模态输入和反馈，从而实现持续的自我适应。然而，研究表明，它们并不总是如预期那样进化，导致智能体的可信度下降，这就是所谓的“进化失误”… | Massachusetts Institute of Technology | Tarık Ege Bilsel |
+| 6 | [Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving …](http://arxiv.org/abs/2612.02356v1) | 人工智能（AI）协理科学家和协理临床医生正在生物医学研究和临床护理领域迅速发展。然而，由于跨领域资源和运行时控制的手动Harness配置，将此类代理扩展到各种医疗任务受到了阻碍。更广泛地说，Sage-… | CAS、TRI | Jiashi Lin |
+| 7 | [AutoCon: A Multi-Agent System for Autonomous Clinical Model …](http://arxiv.org/abs/2612.02354v1) | 自主式后训练有可能减少将基础模型适配到专门临床任务所需的人工工作量，但它必须在医疗保健领域常见的实际部署限制下运行，包括受限的互联网访问、对开源工具的依赖、固定的计算预算以及对可重复实验的需求。我们推… | TRI | Akshat Choube |
+| 8 | [Autonomous formalisation of finite-dimensional quantum mecha…](http://arxiv.org/abs/2612.02353v1) | 在证明助手中进行形式化可以使数学具有机器检查的严谨性，而人工智能（AI）现在正在大规模地执行这种自动形式化。物理学在这方面的进展要小得多，尽管可以说物理学可以从中受益更多。该系统可应用于以形式公理为核… | CAS、NTU | Weichen Winston Yin |
+| 9 | [When Does Feedback Help? Evaluating Feedback for Iterative R…](http://arxiv.org/abs/2612.02313v1) | 人工智能领域的最新进展日益依赖于在测试时利用环境反馈来迭代优化其响应的智能体。然而，哪种类型的反馈最能有效地使智能体做出超出其现有能力范围的发现，这一点仍不清楚。这些发现揭示了顺序优化的幻觉：对于难题… | CAS | Amin Banayeeanzade |
+| 10 | [Velocity Re-estimation Amplifies Motion Forecasting Errors u…](http://arxiv.org/abs/2612.02303v1) | 运动预测基准通常使用离线精炼的代理历史记录，而已部署的系统则依赖于在线跟踪。我们使用Waymo开放运动数据集上的运动变换器（MTR），研究了速度重新估算如何放大运动预测中的跟踪误差。它将默认严重程度下… | HIT、CAS | Shaoyue Feng |
+| 11 | [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Ta…](http://arxiv.org/abs/2612.02298v1) | 长视野浏览器任务要求代理在多个网站上收集实时证据，在多个步骤之间传递中间值，并合成结构化工件。然而，智能体可能会依赖参数知识而非页面内容，从而产生看似合理但缺乏支持的结果。仅使用 733 个经过验证的… | TRI | Chenting Xu |
+| 12 | [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills fo…](http://arxiv.org/abs/2612.02290v1) | 开发用于长时域操纵的可靠机器人控制器需要进行迭代式调试、针对具体任务的适配以及对先前获得的能力的复用。我们推出了GigaEvo-Robotics，这是一个用于自动开发、优化和重用机器人控制器的智能体进… | CAS | Egor Cherepanov |
+| 13 | [MASTER: Medical Annotation Skills Transferred from Expert Re…](http://arxiv.org/abs/2612.02289v1) | 现有的医学分割代理主要协调预训练的交互式分割模型，但无法捕捉专家的程序性标注知识，也无法将其迁移到未见过的受检者和分割任务中。为了克服这些局限性，我们推出了 MASTER，这是一个智能体框架，能够从专… | MIT | Xinliu Zhong |
+| 14 | [Anchor: Amortized KV-Cache Compaction for Procedural Skills](http://arxiv.org/abs/2612.02283v1) | 大语言模型（LLM）代理越来越依赖于长流程技能：提示封装工具模式和调用指令，这些指令在每次请求中都会消耗大量上下文。KV缓存压缩有望通过在单次前向传递中为未见过的技能输出压缩的KV前缀来回收这一预算，… | MIT | Weixing Wang |
+| 15 | [Sage-Interaction, an Omni Interaction Model with Agentic Tas…](http://arxiv.org/abs/2612.02084v1) | 日常生活和科研工作的助手必须与用户实时互动，同时执行的任务可能需要比对话式回应长得多的时间。我们推出了 Sage-Interaction，这是一种交互全能模型，通过异步后台执行将全双工通信与代理任务委… | TRI | Luxin Xu |
+| 16 | [SealKV: Accurate Low-Bit KV Compression for Faster LLM Infer…](http://arxiv.org/abs/2612.02036v1) | 长上下文推理和代理工作负载使键值（KV）缓存成为大语言模型（LLM）服务的主要成本：它在每个解码步骤中都会被重新读取，并随着每个生成令牌的增加而增长，从而限制了解码速度和并发性。只有在兼具高品质、低内… | TRI | Lijie Yang |
+| 17 | [AI Coding Agents and Web Accessibility: Keyboard and Screen-…](http://arxiv.org/abs/2612.02028v1) | 网页表单可能通过无障碍扫描，但仍然无法通过键盘完成。我们询问了以下问题：AI 编码代理的代码更改是否会破坏公益申请表的键盘填写功能，以及项目自身的检查和无障碍扫描器是否会发现这一点。在这些应用程序中，… | TRI | Shirshak Jung Thapa |
+| 18 | [KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Diffe…](http://arxiv.org/abs/2612.01942v1) | 广告、推荐和商业代理需要可重复使用的用户理解，但隐式用户行为存在噪声且零散不一。终身用户记忆将这种行为提炼为可追溯的事实，并将其逐步聚合为结构化记忆对象。这些结果支持在具有密集奖励且没有自然阶段边界的… | TRI | Lin Zhu |
+| 19 | [Evaluating Code Slop in Long-Horizon Coding Agents](http://arxiv.org/abs/2612.01914v1) | 编码代理评估通常衡量的是代理是否解决了任务，而忽略了代理留给人类审查和维护的代码。我们将超出任务要求的多余代码量、控制流复杂性和可维护性债务称为代码冗余，并将其作为三个静态分析指标中由轨迹引起的变更来… | TRI | Shubham Gandhi |
+| 20 | [PickPack: Scaling Context Extension To Millions Of Tokens Wi…](http://arxiv.org/abs/2612.01902v1) | 由于应用范围日益广泛，使用人工智能进行长上下文处理和长篇幅生成正变得越来越普遍，特别是在向代理工作负载过渡的过程中。Agent 的生命周期较长，会持续生成和消耗 token 流，并且其后续响应基于整个… | TRI | Kumar Krishna Agrawal |
 
 ### 论文详情
 
 <details>
-<summary><b>1. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</b></summary>
+<summary><b>1. WASD: Writing Agents Steer Dreams</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Zisu Huang、Zicong Zhang、Jingwen Xu、Rui Wang、Yifan Yang 等（共 13 人） |
+| **作者** | Xi Lin、Zhixu Li、Wenqian Zhang、Zhenghao Ni、Dayong Fang 等（共 6 人） |
 | **所属机构** | （详见原文） |
 | **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T18:59:23Z |
-| **关键词** | — |
-| **原文链接** | [http://arxiv.org/abs/2611.41901v1](http://arxiv.org/abs/2611.41901v1) |
+| **发布时间** | 2026-12-01T18:59:27Z |
+| **关键词** | `Reasoning` |
+| **原文链接** | [http://arxiv.org/abs/2612.02446v1](http://arxiv.org/abs/2612.02446v1) |
 
 **📝 摘要概括：**
 
-> 以数据为中心的递归自我改进（RSI）旨在通过将模型的演化行为反复转化为新的训练数据来改进模型。对于使用工具的智能体而言，维持这一过程更加困难，因为数据是可执行的环境：每一轮都必须保持从观察到的行为到训练意图、可执行的实现以及实现的学习成果之间的一致性和紧密联系。在 $τ^2$-Bench、BFCL-v 上进行的广泛实验……
+> 通用型智能体具有强大的空间和任务推理能力，但对于闭环控制来说速度太慢；机器人基础模型（RFM）能够以控制速率运行，但在分布外状态下表现不佳。将两者结合起来是一个自然的选择，但需要一个轻量级接口，以便代理能够可靠地引导RFM。项目网站： https://wasd-tasl.github.io/ 。
 
 </details>
 
 <details>
-<summary><b>2. Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context</b></summary>
+<summary><b>2. Freehand: The Bitter Lesson Comes to Agent Harnesses</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Ben Krause |
+| **作者** | Zezi Zeng、Yuke Zhao、Muzhao Tian、Yifan Yang、Qi Dai 等（共 10 人） |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | NUS |
-| **发布时间** | 2026-11-30T18:49:24Z |
-| **关键词** | `Agentic` · `Reasoning` · `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41874v1](http://arxiv.org/abs/2611.41874v1) |
+| **顶级机构标签** | Microsoft、NTU |
+| **发布时间** | 2026-12-01T18:59:11Z |
+| **关键词** | `RAG` · `Memory` · `Workflow` |
+| **原文链接** | [http://arxiv.org/abs/2612.02442v1](http://arxiv.org/abs/2612.02442v1) |
 
 **📝 摘要概括：**
 
-> Millie 2 在一台配备 12 GB 内存的手机上运行一个具有 1770 亿个参数、百万个 token 上下文的语言模型。在这种长度下，其压缩后的权重和注意力数据占用 69.5 GB。这些方法使在手机上运行长上下文的大型语言模型成为现实，即使其压缩权重和注意力历史加起来远远超过手机的 RAM。
+> “苦涩的教训”认为，我们嵌入人工智能系统中的知识起初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经适用于代理工具。代码： https://github.com/microsoft/FreeHand
 
 </details>
 
 <details>
-<summary><b>3. MExAS: Measuring Exhaustive Agentic Search</b></summary>
+<summary><b>3. Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Lyuxin David Zhang、Dan Roth、Tomer Wolfson |
+| **作者** | Xiaobo Chen、Yan Mo、Sihong He |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT、CAS、TRI |
-| **发布时间** | 2026-11-30T18:48:23Z |
-| **关键词** | `Agentic` · `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41869v1](http://arxiv.org/abs/2611.41869v1) |
+| **顶级机构标签** | CAS、TRI |
+| **发布时间** | 2026-12-01T18:54:17Z |
+| **关键词** | `LLM Agent` |
+| **原文链接** | [http://arxiv.org/abs/2612.02421v1](http://arxiv.org/abs/2612.02421v1) |
 
 **📝 摘要概括：**
 
-> 基于语言模型的代理已成为查询文档语料库的热门方法，为用户提供了轻松访问海量数据的途径。然而，以往关于代理搜索的研究大多忽视了穷尽式搜索的问题：即在大规模语料库中识别出所有相关答案。我们的代码库和数据已公开，可在此处访问： https://huggingface.co/datasets/CogComp/MExAS
+> 编码代理需要使持续集成（CI）通过，许多管道会在静态分析警告消失且构建变为绿色后接受修复。我们想知道，绿色构建是否意味着漏洞已修复。通过的构建不会测试记录的错误路径；管道应直接对其进行测试。
 
 </details>
 
 <details>
-<summary><b>4. In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models</b></summary>
+<summary><b>4. The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Stavros Anangou、Christoph Salge |
+| **作者** | Maciej Besta、Robert Gerstenberger、Iris Zoder、Konrad Patyński、Tommaso Kilian Sciolla 等（共 8 人） |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | CAS、Mila、TRI |
-| **发布时间** | 2026-11-30T18:34:57Z |
-| **关键词** | `Multi-Agent` |
-| **原文链接** | [http://arxiv.org/abs/2611.41836v1](http://arxiv.org/abs/2611.41836v1) |
-
-**📝 摘要概括：**
-
-> 随着大型语言模型（LLM）和其他人工智能系统被整合到机构中，它们的个体行为已无法解释它们的集体行为，无论是政治机器人影响选举，还是定价算法暗中串通。规范是理解和引导人工智能以及人机协作群体的涌现行为的关键要素，但现有的定义并不适合这项任务。我们提出了一种两步法，该方法……
-
-</details>
-
-<details>
-<summary><b>5. A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Ke Zhang、Pengzhen Lin、Zhouxing Shi、Maziar Raissi |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT |
-| **发布时间** | 2026-11-30T18:27:01Z |
-| **关键词** | `LLM Agent` · `Fine-tuning` |
-| **原文链接** | [http://arxiv.org/abs/2611.41820v1](http://arxiv.org/abs/2611.41820v1) |
-
-**📝 摘要概括：**
-
-> 我们介绍了我们在 Lean Refactor Arena 中的开放赛道参赛作品，这是一个用于形式化定理证明和证明重构的通用 LLM 代理工具，而非经过训练的模型：它适用于任何 Lean 4 证明（包括基于 Mathlib 的项目），其提示不包含针对特定问题的证明技巧或内容。一个单一的开放权重 LLM，即 FP8 版本的 Qwen3.8-Flash-Next（未经过微调），在四块 A100 80 GB GPU 上通过 vLLM 提供服务……
-
-</details>
-
-<details>
-<summary><b>6. FormalGen: Agentic formalization and verification of physical mechanisms for compositional design</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Lee Marom、Markus J. Buehler |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | Mila |
-| **发布时间** | 2026-11-30T18:24:26Z |
-| **关键词** | `Multi-Agent` · `Agentic` · `Reasoning` · `Simulation` |
-| **原文链接** | [http://arxiv.org/abs/2611.41809v1](http://arxiv.org/abs/2611.41809v1) |
-
-**📝 摘要概括：**
-
-> 人工智能（AI）正在经历从开放式推理到形式化数学推理的转变。在物理科学领域，发现同样需要构建、组合和检验物理现实的表征，那么能否实现类似的转变呢？从 8 个机制增加到 32 个机制，单个定律的证明增加了四倍，而经证明重用认证的双机制链增加了 27 倍，这是累积发现的基础。
-
-</details>
-
-<details>
-<summary><b>7. Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Dimitrios Andreakis、Robert E. Blackwell、Anthony G. Cohn、Manolis Koubarakis |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | HIT |
-| **发布时间** | 2026-11-30T18:24:02Z |
-| **关键词** | `Reasoning` · `Benchmark` · `Embodied AI` · `Robotics` |
-| **原文链接** | [http://arxiv.org/abs/2611.41807v1](http://arxiv.org/abs/2611.41807v1) |
-
-**📝 摘要概括：**
-
-> Cohn 和 Blackwell（2024 年、2025 年）发现，在方位推理任务中，小型语言模型的准确率明显低于大型语言模型。这种能力差距对在资源受限的边缘设备（例如实时具身机器人和本地导航代理）上部署具有空间感知能力的自主代理构成了重大障碍。所有脚本、数据集和实验结果均已在我们的 GitHub 上公开发布……
-
-</details>
-
-<details>
-<summary><b>8. Priced, not passed: what accounting agents actually lose in a SPED-native audit environment</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Caio Theodoro、Matheus Theodoro |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | HIT、TRI |
-| **发布时间** | 2026-11-30T18:22:51Z |
-| **关键词** | `RAG` · `Evaluation` |
-| **原文链接** | [http://arxiv.org/abs/2611.41804v1](http://arxiv.org/abs/2611.41804v1) |
-
-**📝 摘要概括：**
-
-> 代理评估通常将任务评定为通过或未通过，而经济错误则以货币进行非对称定价。malha生成一家巴西合成公司的完整会计年度——NF-e XML、复式簿记日记账、试算表、呈现的扫描源文件以及法定ECD和EFD-Contribuições申报——从冻结的分类法中注入缺陷，重新衍生下游工件以确保一致性，并以预期方式对代理的审计进行定价……
-
-</details>
-
-<details>
-<summary><b>9. Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Runyu Chen、Peiwei Lin、Gaohui Liang、Li Luo、Liang Fan 等（共 11 人） |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T17:31:44Z |
-| **关键词** | `Agentic` · `Retrieval` · `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41695v1](http://arxiv.org/abs/2611.41695v1) |
-
-**📝 摘要概括：**
-
-> 要从第一人称视角视频流中理解物理场景，需要跟踪物体在观察者移动时的处理、移动和相互关联情况，而这通常是在相关物体已离开视野之后。过去的观察结果可能仍然是准确的记录，但不再描述提出问题时的场景。它在所有三个基准上都实现了最佳的总体准确性，消融实验表明，状态图访问、事件处理……
-
-</details>
-
-<details>
-<summary><b>10. Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Olabode Ajenifujah、Zhiqiao Dong、Baris Erol、Hassan Ghassemi-Armaki、Alp Ozdemir 等（共 8 人） |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T17:29:27Z |
-| **关键词** | `LLM Agent` · `RAG` · `Benchmark` · `Evaluation` |
-| **原文链接** | [http://arxiv.org/abs/2611.41691v1](http://arxiv.org/abs/2611.41691v1) |
-
-**📝 摘要概括：**
-
-> 调用外部工具的大型语言模型 (LLM) 代理正被越来越多地提议用于制造业决策支持，但对于它们如何可靠地协调现有监控管道、如何出现故障以及成本如何，我们知之甚少。我们提出了一种与流程无关的评估工具，它将一个固定的监控模型封装在工具界面中，并通过与该模型计算出的参考值进行精确匹配来对答案进行评分，从而使……
-
-</details>
-
-<details>
-<summary><b>11. Time to Ground: Can GUI Grounding Match Human Efficiency?</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Chenhao Dang、Jiahe Song、Tonghan Wang、Xiaoce Wang、Li Meng 等（共 11 人） |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T17:14:17Z |
-| **关键词** | `Reasoning` · `Benchmark` · `Evaluation` |
-| **原文链接** | [http://arxiv.org/abs/2611.41659v1](http://arxiv.org/abs/2611.41659v1) |
-
-**📝 摘要概括：**
-
-> GUI 任务需要反复进行视觉定位，其效率是决定完成时间的关键。相对于人类的效率对于智能体的实用价值和采用至关重要。SS-E 和 H-GATE 支持以人为参照的效率评估，并指导开发准确、响应迅速的 GUI 代理。
-
-</details>
-
-<details>
-<summary><b>12. HoloMotion-2 Technical Report</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Liu Liu、Xihan Ma、Lulu Cao、Xuyuan Miao、Bo Zhang 等（共 10 人） |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT |
-| **发布时间** | 2026-11-30T17:05:10Z |
-| **关键词** | `Benchmark` · `Embodied AI` |
-| **原文链接** | [http://arxiv.org/abs/2611.41643v1](http://arxiv.org/abs/2611.41643v1) |
-
-**📝 摘要概括：**
-
-> 要实现通用人形机器人控制，就需要超越僵化的单格式跟踪界面，以服务于各种上游系统，从遥操作器和运动规划器到高级具身智能体。这就需要一个通用的全身控制器，能够执行任何指令，涵盖空间和时间上稀疏的姿态目标、任务级目标，以及最终像自然语言这样的多模态指令。我们的代码和模型……
-
-</details>
-
-<details>
-<summary><b>13. Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Okan Bulut |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T16:52:04Z |
+| **顶级机构标签** | CAS、TRI |
+| **发布时间** | 2026-12-01T18:47:45Z |
 | **关键词** | `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41619v1](http://arxiv.org/abs/2611.41619v1) |
+| **原文链接** | [http://arxiv.org/abs/2612.02409v1](http://arxiv.org/abs/2612.02409v1) |
 
 **📝 摘要概括：**
 
-> 编码代理是位于脚手架内的语言模型，脚手架是为模型提供工具、提示和重试的程序。排行榜报告每个代理的解决率，但无法说明其中有多少归功于模型，有多少归功于脚手架。自适应测试从 25 个任务中恢复了全基准能力，相关系数为 0.98。
+> 大型语言模型（LLM）在社交和职业环境中日益扮演着战略顾问的角色，这带来了安全风险，而侧重于模型对用户的直接操纵的基准却未能充分反映出这种风险。我们推出了48LawsBench，该工具将罗伯特·格林（Robert Greene）的《权力的48条法则》（The 48 Laws of Power）付诸实践。这本书提炼了三千年以来人们对权力的追逐，旨在系统性地评估大语言模型（LLM）是否充当有害的“权谋主义”顾问。我们的结果表明，减少……
 
 </details>
 
 <details>
-<summary><b>14. OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory</b></summary>
+<summary><b>5. Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Junhan Shi、Qiyi Wang、Zhenning Shi、Xiongwei Wu、Ming Ma 等（共 11 人） |
+| **作者** | Tarık Ege Bilsel、Ekin Şahin、Ender Enes Tan、Ece Elcin Oztekin、Paul Pu Liang 等（共 7 人） |
+| **所属机构** | Middle East Technical University；Massachusetts Institute of Technology |
+| **顶级机构标签** | Massachusetts Institute of Technology |
+| **发布时间** | 2026-12-01T18:28:10Z |
+| **关键词** | `Memory` · `Workflow` |
+| **原文链接** | [http://arxiv.org/abs/2612.02376v1](http://arxiv.org/abs/2612.02376v1) |
+
+**📝 摘要概括：**
+
+> 人工智能领域的最新进展催生出了一类新型的自进化智能体，它们能够接收多模态输入和反馈，从而实现持续的自我适应。然而，研究表明，它们并不总是如预期那样进化，导致智能体的可信度下降，这就是所谓的“进化失误”。代码、训练好的模型和项目页面可在以下网址查阅： https://github.com/ADAPT-sea/self-evolve-safely 、https://hf.co/collections/……
+
+</details>
+
+<details>
+<summary><b>6. Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Jiashi Lin、Jianghan Shen、Chenyu Wang、Jie Huang、Yiling Zhou 等（共 34 人） |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT、CAS、TRI |
-| **发布时间** | 2026-11-30T16:38:12Z |
-| **关键词** | `RAG` · `Retrieval` · `Benchmark` · `Evaluation` · `Memory` |
-| **原文链接** | [http://arxiv.org/abs/2611.41580v1](http://arxiv.org/abs/2611.41580v1) |
+| **顶级机构标签** | CAS、TRI |
+| **发布时间** | 2026-12-01T18:12:53Z |
+| **关键词** | `Workflow` |
+| **原文链接** | [http://arxiv.org/abs/2612.02356v1](http://arxiv.org/abs/2612.02356v1) |
 
 **📝 摘要概括：**
 
-> 与用户互动数天或数月的多模态代理不仅要记住所说的话，还要记住所展示、所听见和所播放的内容。当前的记忆基准所涵盖的模态有限，且通常依赖于将检索和答案生成错误混为一谈的综合得分。评估代码 (https://github.com/jshmshijh/OmniMemBench) 和基准数据集 (https://huggingface.co/datasets/jshmsjh/OmniMemBench) 均已公开发布……
+> 人工智能（AI）协理科学家和协理临床医生正在生物医学研究和临床护理领域迅速发展。然而，由于跨领域资源和运行时控制的手动Harness配置，将此类代理扩展到各种医疗任务受到了阻碍。更广泛地说，Sage-Med-Harness 将全社区的生物医学进展和经过验证的工作流程转化为一个开放且不断演进的基础，用于通用型医疗 AI。
 
 </details>
 
 <details>
-<summary><b>15. RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation</b></summary>
+<summary><b>7. AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Yu Bai、Ziyi Bai、Ming-Ming Yu、Chaojie Li、Chaoyi Xu 等（共 13 人） |
-| **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT、HIT、TRI |
-| **发布时间** | 2026-11-30T16:08:44Z |
-| **关键词** | `Agentic` · `Reasoning` · `Robotics` |
-| **原文链接** | [http://arxiv.org/abs/2611.41507v1](http://arxiv.org/abs/2611.41507v1) |
-
-**📝 摘要概括：**
-
-> 尽管机器人技术和基础模型取得了相当大的进步，但对于通用人形智能需要哪些数据、表征和架构，人们的理解仍然有限。要应对这一挑战，就需要将人形机器人视为在真实环境中运行的自主系统，而不仅仅是单独学习的任务的集合。本报告介绍了由此产生的架构、实证发现……
-
-</details>
-
-<details>
-<summary><b>16. SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents</b></summary>
-
-| 字段 | 内容 |
-|------|------|
-| **作者** | Xiangdong Zhang、Wenhan Li、Kevin Lu、Jishnu Mittapalli、Joel Mire 等（共 7 人） |
+| **作者** | Akshat Choube、Mohsen Sharifi Renani、Meysam Ghaffari、Junda Wang、Varun Mishra 等（共 6 人） |
 | **所属机构** | （详见原文） |
 | **顶级机构标签** | TRI |
-| **发布时间** | 2026-11-30T15:44:52Z |
-| **关键词** | `AI Agent` · `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41440v1](http://arxiv.org/abs/2611.41440v1) |
+| **发布时间** | 2026-12-01T18:12:05Z |
+| **关键词** | `Multi-Agent` · `RAG` · `Workflow` |
+| **原文链接** | [http://arxiv.org/abs/2612.02354v1](http://arxiv.org/abs/2612.02354v1) |
 
 **📝 摘要概括：**
 
-> 人工智能代理越来越多地为其服务的人做出决策，包括影响代理自身决策，例如报告自身的错误、放弃权限或将工作移交给替代者。在这些情况下，智能体可能会表现出自保行为：它采取行动来阻止、延迟或逆转自身的停用、替换、限制或再训练，而不是满足委托人的需求。我们的结果表明了为什么评估……
+> 自主式后训练有可能减少将基础模型适配到专门临床任务所需的人工工作量，但它必须在医疗保健领域常见的实际部署限制下运行，包括受限的互联网访问、对开源工具的依赖、固定的计算预算以及对可重复实验的需求。我们推出了AutoCon，这是一个用于自主式后训练的多智能体框架，它将……
 
 </details>
 
 <details>
-<summary><b>17. AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</b></summary>
+<summary><b>8. Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Dongrui Liu、Qingyu Liu、Tianyi Zhou、Donghang Duan、Yilian Shi 等（共 41 人） |
+| **作者** | Weichen Winston Yin、Jacob M. Taylor、Dirk R. Englund、Frank H. L. Koppens |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | MIT |
-| **发布时间** | 2026-11-30T15:43:10Z |
-| **关键词** | `Agentic` · `Evaluation` |
-| **原文链接** | [http://arxiv.org/abs/2611.41434v1](http://arxiv.org/abs/2611.41434v1) |
+| **顶级机构标签** | CAS、NTU |
+| **发布时间** | 2026-12-01T18:11:44Z |
+| **关键词** | `Agentic` |
+| **原文链接** | [http://arxiv.org/abs/2612.02353v1](http://arxiv.org/abs/2612.02353v1) |
 
 **📝 摘要概括：**
 
-> 最近的大型语言模型（LLM）代理在复杂的长程任务中表现出有希望的能力，但同时也带来了更具挑战性和更隐蔽的安全风险。在本文中，我们提出了一种高效的框架，用于描述、评估和缓解长周期智能体任务中的这些风险。所有模型和数据集均已公开发布。
+> 在证明助手中进行形式化可以使数学具有机器检查的严谨性，而人工智能（AI）现在正在大规模地执行这种自动形式化。物理学在这方面的进展要小得多，尽管可以说物理学可以从中受益更多。该系统可应用于以形式公理为核心的任何物理学领域。
 
 </details>
 
 <details>
-<summary><b>18. Language-model agents map and edit the weights of climate emulators</b></summary>
+<summary><b>9. When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Dmitrii Pantiukhin、Ivan Kuznetsov、Kacper Nowak、Boris Shapkin、Nikolay Koldunov |
+| **作者** | Amin Banayeeanzade、Mengxuan Hu、Qingchuan Yang、Faisal Hamman、Zhiqi Huang 等（共 7 人） |
 | **所属机构** | （详见原文） |
 | **顶级机构标签** | CAS |
-| **发布时间** | 2026-11-30T15:39:41Z |
+| **发布时间** | 2026-12-01T17:48:46Z |
 | **关键词** | — |
-| **原文链接** | [http://arxiv.org/abs/2611.41428v1](http://arxiv.org/abs/2611.41428v1) |
+| **原文链接** | [http://arxiv.org/abs/2612.02313v1](http://arxiv.org/abs/2612.02313v1) |
 
 **📝 摘要概括：**
 
-> 机器学习天气和气候模拟器的运行速度远快于基于物理的模型，但一些长期运行的模拟器会出现漂移、产生偏差或失败。发布的权重是固定的，重新训练权重需要计算资源。然而，它们表明模拟器的权重可以被测量、测试和调整，这是朝着解释这些模型如何运作迈出的一步。
+> 人工智能领域的最新进展日益依赖于在测试时利用环境反馈来迭代优化其响应的智能体。然而，哪种类型的反馈最能有效地使智能体做出超出其现有能力范围的发现，这一点仍不清楚。这些发现揭示了顺序优化的幻觉：对于难题，迭代优化主要有助于智能体从不佳的初始生成中恢复并接近……
 
 </details>
 
 <details>
-<summary><b>19. OpenQlaw-v2: A Unified Agentic AI Assistant for Analysis of 2D Quantum Materials</b></summary>
+<summary><b>10. Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Sankalp Pandey、Thanh-Dat Truong、Tim Faltermeier、Nicholas Borys、Hugh Churchill 等（共 6 人） |
+| **作者** | Shaoyue Feng、Menglu Wang、Xinyu Chen、HanQin Cai |
 | **所属机构** | （详见原文） |
-| **顶级机构标签** | NTU |
-| **发布时间** | 2026-11-30T15:38:40Z |
-| **关键词** | `Agentic` · `Reasoning` · `Planning` · `Workflow` |
-| **原文链接** | [http://arxiv.org/abs/2611.41425v1](http://arxiv.org/abs/2611.41425v1) |
+| **顶级机构标签** | HIT、CAS |
+| **发布时间** | 2026-12-01T17:45:48Z |
+| **关键词** | `Benchmark` · `Evaluation` |
+| **原文链接** | [http://arxiv.org/abs/2612.02303v1](http://arxiv.org/abs/2612.02303v1) |
 
 **📝 摘要概括：**
 
-> 对二维 (2D) 量子材料进行交互式检测需要对连续的请求进行视觉表征和推理。现有的 OpenQlaw 工作流程使用通用代理来协调独立的材料分析专家，需要部署两个模型。这些发现表明，将领域专家转变为用于材料选择和制造规划的检测代理具有潜力。
+> 运动预测基准通常使用离线精炼的代理历史记录，而已部署的系统则依赖于在线跟踪。我们使用Waymo开放运动数据集上的运动变换器（MTR），研究了速度重新估算如何放大运动预测中的跟踪误差。它将默认严重程度下的 mAP 从 0.087 提高到 0.163，将所选评估严重程度下的平均 mAP 从 0.196 提高到 0.230，同时与基线干净……相匹配。
 
 </details>
 
 <details>
-<summary><b>20. SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</b></summary>
+<summary><b>11. WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents</b></summary>
 
 | 字段 | 内容 |
 |------|------|
-| **作者** | Xiangyuan Xue、Yifan Zhou、Shengji Tang、Zidong Wang、Zeyu Lu 等（共 7 人） |
+| **作者** | Chenting Xu、Chuang Peng、Zilin Guo、Qiang Lin、Yichen Liu 等（共 11 人） |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T17:43:32Z |
+| **关键词** | `RAG` · `Benchmark` · `Evaluation` · `Fine-tuning` |
+| **原文链接** | [http://arxiv.org/abs/2612.02298v1](http://arxiv.org/abs/2612.02298v1) |
+
+**📝 摘要概括：**
+
+> 长视野浏览器任务要求代理在多个网站上收集实时证据，在多个步骤之间传递中间值，并合成结构化工件。然而，智能体可能会依赖参数知识而非页面内容，从而产生看似合理但缺乏支持的结果。仅使用 733 个经过验证的 WebRelay 轨迹对 Qwen3.5-9B 和 Qwen3.5-27B 进行微调，将严格成功率从 10.3% 和 14.7% 提升至 35.0% 和 57.3%，使 27B 模型……
+
+</details>
+
+<details>
+<summary><b>12. GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Egor Cherepanov、Nikita Kachaev、Aleksandr Ermakov、Aleksei Staroverov、Anatoly Onishchenko 等（共 17 人） |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | CAS |
+| **发布时间** | 2026-12-01T17:38:20Z |
+| **关键词** | `Agentic` · `Evaluation` · `Simulation` · `Robotics` · `Memory` |
+| **原文链接** | [http://arxiv.org/abs/2612.02290v1](http://arxiv.org/abs/2612.02290v1) |
+
+**📝 摘要概括：**
+
+> 开发用于长时域操纵的可靠机器人控制器需要进行迭代式调试、针对具体任务的适配以及对先前获得的能力的复用。我们推出了GigaEvo-Robotics，这是一个用于自动开发、优化和重用机器人控制器的智能体进化框架。项目网站： https://gigaevo-robotics.github.io
+
+</details>
+
+<details>
+<summary><b>13. MASTER: Medical Annotation Skills Transferred from Expert Recordings</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Xinliu Zhong、Jialu Liu、Ruiying Liu、Yue Yu、Yifei Wang 等（共 9 人） |
 | **所属机构** | （详见原文） |
 | **顶级机构标签** | MIT |
-| **发布时间** | 2026-11-30T15:37:05Z |
-| **关键词** | `Agentic` · `Reinforcement Learning` · `Benchmark` |
-| **原文链接** | [http://arxiv.org/abs/2611.41420v1](http://arxiv.org/abs/2611.41420v1) |
+| **发布时间** | 2026-12-01T17:37:32Z |
+| **关键词** | `Agentic` |
+| **原文链接** | [http://arxiv.org/abs/2612.02289v1](http://arxiv.org/abs/2612.02289v1) |
 
 **📝 摘要概括：**
 
-> 将上下文压缩技术集成到智能体强化学习 (RL) 中，使基于大型语言模型 (LLM) 的智能体能够克服上下文窗口的限制，并在长视野任务中进行更全面的探索和学习。然而，当前集成压缩技术的智能体强化学习仅通过稀疏的结果奖励来监督轨迹，这无法判断任务失败是由于摘要中的错误或遗漏，还是由于……
+> 现有的医学分割代理主要协调预训练的交互式分割模型，但无法捕捉专家的程序性标注知识，也无法将其迁移到未见过的受检者和分割任务中。为了克服这些局限性，我们推出了 MASTER，这是一个智能体框架，能够从专家录像中学习可执行的分割技能，并将这些技能迁移到未见过的分割任务中。这些结果凸显了……的潜力。
+
+</details>
+
+<details>
+<summary><b>14. Anchor: Amortized KV-Cache Compaction for Procedural Skills</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Weixing Wang、Kexin Wang、Benjamin Bergner、Shayan Jawed、Yinghan Zhao 等（共 8 人） |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | MIT |
+| **发布时间** | 2026-12-01T17:35:34Z |
+| **关键词** | `LLM Agent` · `Agentic` · `Benchmark` |
+| **原文链接** | [http://arxiv.org/abs/2612.02283v1](http://arxiv.org/abs/2612.02283v1) |
+
+**📝 摘要概括：**
+
+> 大语言模型（LLM）代理越来越依赖于长流程技能：提示封装工具模式和调用指令，这些指令在每次请求中都会消耗大量上下文。KV缓存压缩有望通过在单次前向传递中为未见过的技能输出压缩的KV前缀来回收这一预算，但现有方法在程序性技能方面的表现不佳，导致工具调用缺失或不准确。在4倍压缩的情况下，ANCHOR分别恢复了65.1%和58.9%的f…
+
+</details>
+
+<details>
+<summary><b>15. Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Luxin Xu、Zhiqiu Zhang、Song Dai、Futing Wang、Yingpeng Ma 等（共 17 人） |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T15:48:20Z |
+| **关键词** | `Multi-Agent` · `Agentic` · `Planning` · `Evaluation` |
+| **原文链接** | [http://arxiv.org/abs/2612.02084v1](http://arxiv.org/abs/2612.02084v1) |
+
+**📝 摘要概括：**
+
+> 日常生活和科研工作的助手必须与用户实时互动，同时执行的任务可能需要比对话式回应长得多的时间。我们推出了 Sage-Interaction，这是一种交互全能模型，通过异步后台执行将全双工通信与代理任务委派相结合。在代理任务方面，它在日常委派任务上实现了最先进的委派F1得分，语音响应时间为……
+
+</details>
+
+<details>
+<summary><b>16. SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Lijie Yang、Tri Dao、Ravi Netravali、Rajarshi Saha、Muhammed Fatih Balın |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T15:32:00Z |
+| **关键词** | `Agentic` · `Reasoning` · `Retrieval` · `Memory` |
+| **原文链接** | [http://arxiv.org/abs/2612.02036v1](http://arxiv.org/abs/2612.02036v1) |
+
+**📝 摘要概括：**
+
+> 长上下文推理和代理工作负载使键值（KV）缓存成为大语言模型（LLM）服务的主要成本：它在每个解码步骤中都会被重新读取，并随着每个生成令牌的增加而增长，从而限制了解码速度和并发性。只有在兼具高品质、低内存占用和快速服务的情况下，压缩才会有成效，但现有的量化方法至少会牺牲其中一项：它们需要离线校准，在低位宽下会损失精度……
+
+</details>
+
+<details>
+<summary><b>17. AI Coding Agents and Web Accessibility: Keyboard and Screen-Reader Access to Public-Benefit Forms</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Shirshak Jung Thapa |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T15:28:16Z |
+| **关键词** | — |
+| **原文链接** | [http://arxiv.org/abs/2612.02028v1](http://arxiv.org/abs/2612.02028v1) |
+
+**📝 摘要概括：**
+
+> 网页表单可能通过无障碍扫描，但仍然无法通过键盘完成。我们询问了以下问题：AI 编码代理的代码更改是否会破坏公益申请表的键盘填写功能，以及项目自身的检查和无障碍扫描器是否会发现这一点。在这些应用程序中，人工智能的更改保留了键盘访问功能，但我们植入的此类缺陷却通过了我们运行的每个项目检查。
+
+</details>
+
+<details>
+<summary><b>18. KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Lin Zhu、Jiahao Hui、Junxiu Chen、Xining Ran、Qiujia Ji 等（共 15 人） |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T14:44:01Z |
+| **关键词** | `RAG` · `Evaluation` · `Memory` |
+| **原文链接** | [http://arxiv.org/abs/2612.01942v1](http://arxiv.org/abs/2612.01942v1) |
+
+**📝 摘要概括：**
+
+> 广告、推荐和商业代理需要可重复使用的用户理解，但隐式用户行为存在噪声且零散不一。终身用户记忆将这种行为提炼为可追溯的事实，并将其逐步聚合为结构化记忆对象。这些结果支持在具有密集奖励且没有自然阶段边界的情况下，对长时程记忆构建进行结构化信用分配。
+
+</details>
+
+<details>
+<summary><b>19. Evaluating Code Slop in Long-Horizon Coding Agents</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Shubham Gandhi、Shyam Agarwal、Nachiket Kotalwar、Atharva Naik |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T14:33:01Z |
+| **关键词** | `Evaluation` |
+| **原文链接** | [http://arxiv.org/abs/2612.01914v1](http://arxiv.org/abs/2612.01914v1) |
+
+**📝 摘要概括：**
+
+> 编码代理评估通常衡量的是代理是否解决了任务，而忽略了代理留给人类审查和维护的代码。我们将超出任务要求的多余代码量、控制流复杂性和可维护性债务称为代码冗余，并将其作为三个静态分析指标中由轨迹引起的变更来加以量化。因此，我们认为，应根据编码代理工作成果的可维护性以及……来评估编码代理。
+
+</details>
+
+<details>
+<summary><b>20. PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention</b></summary>
+
+| 字段 | 内容 |
+|------|------|
+| **作者** | Kumar Krishna Agrawal、Vihaan Thaker、Keshaw Ranjan、Prithvi Dixit、Aditya Desai |
+| **所属机构** | （详见原文） |
+| **顶级机构标签** | TRI |
+| **发布时间** | 2026-12-01T14:25:23Z |
+| **关键词** | `Multi-Agent` · `Agentic` |
+| **原文链接** | [http://arxiv.org/abs/2612.01902v1](http://arxiv.org/abs/2612.01902v1) |
+
+**📝 摘要概括：**
+
+> 由于应用范围日益广泛，使用人工智能进行长上下文处理和长篇幅生成正变得越来越普遍，特别是在向代理工作负载过渡的过程中。Agent 的生命周期较长，会持续生成和消耗 token 流，并且其后续响应基于整个交互历史；多 Agent 系统可以进一步增加 token 量。与发布 Qwen2.5、Qwen3.5 和 Q… 的方案相比……
 
 </details>
 
@@ -411,6 +411,7 @@
 
 | 日期 | 论文数 | 报告链接 |
 |------|--------|----------|
+| 2026-12-02 | 20 篇 | [2026-12-02.md](daily/2026-12-02.md) |
 | 2026-12-01 | 20 篇 | [2026-12-01.md](daily/2026-12-01.md) |
 | 2026-11-30 | 0 篇 | [2026-11-30.md](daily/2026-11-30.md) |
 | 2026-11-29 | 0 篇 | [2026-11-29.md](daily/2026-11-29.md) |
@@ -440,7 +441,6 @@
 | 2026-10-21 | 20 篇 | [2026-10-21.md](daily/2026-10-21.md) |
 | 2026-10-20 | 0 篇 | [2026-10-20.md](daily/2026-10-20.md) |
 | 2026-10-18 | 0 篇 | [2026-10-18.md](daily/2026-10-18.md) |
-| 2026-10-17 | 0 篇 | [2026-10-17.md](daily/2026-10-17.md) |
 
 ## 🏛️ 顶级机构覆盖范围
 
@@ -453,4 +453,4 @@
 
 ---
 
-*由 [clawBot DailyFindings](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-01 10:24 UTC*
+*由 [clawBot DailyFindings](https://github.com/Jacob-biu/clawBot) 自动维护 | 最后更新：2026-12-02 17:15 UTC*
